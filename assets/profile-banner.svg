@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" role="img" aria-labelledby="title desc">
+  <title id="title">MrLutin — Atelier numérique</title>
+  <desc id="desc">Bannière sombre et lumineuse pour un créateur qui construit des jeux, des outils et des univers numériques.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080b18"/>
+      <stop offset=".52" stop-color="#11152b"/>
+      <stop offset="1" stop-color="#21163a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="75%" cy="48%" r="54%">
+      <stop offset="0" stop-color="#4c4dff" stop-opacity=".38"/>
+      <stop offset=".5" stop-color="#1cc8e8" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#11152b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#53e2e6"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#b8c2ff" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1400" height="420" rx="30" fill="url(#bg)"/>
+  <rect width="1400" height="420" rx="30" fill="url(#grid)"/>
+  <rect width="1400" height="420" rx="30" fill="url(#glow)"/>
+  <path d="M0 340C250 310 410 390 650 348S1060 290 1400 350" fill="none" stroke="#56d7e8" stroke-opacity=".15" stroke-width="1"/>
+  <path d="M0 365C270 335 430 410 680 370S1070 315 1400 373" fill="none" stroke="#a78bfa" stroke-opacity=".13" stroke-width="1"/>
+  <g fill="none" stroke="url(#accent)" opacity=".75">
+    <circle cx="1110" cy="205" r="112" stroke-width="1.5"/>
+    <circle cx="1110" cy="205" r="82" stroke-width="1" stroke-dasharray="3 9"/>
+    <circle cx="1110" cy="205" r="52" stroke-width="1"/>
+    <path d="M998 205h224M1110 93v224" stroke-opacity=".24"/>
+  </g>
+  <g fill="#53e2e6" filter="url(#softGlow)">
+    <rect x="1105" y="200" width="10" height="10" rx="2"/>
+    <rect x="1008" y="157" width="7" height="7" rx="1"/>
+    <rect x="1200" y="246" width="7" height="7" rx="1"/>
+    <rect x="1146" y="108" width="6" height="6" rx="1"/>
+  </g>
+  <g fill="#a78bfa" opacity=".8">
+    <rect x="1250" y="112" width="10" height="10" rx="2"/>
+    <rect x="1264" y="112" width="10" height="10" rx="2" opacity=".4"/>
+    <rect x="1250" y="126" width="10" height="10" rx="2" opacity=".4"/>
+    <rect x="1278" y="126" width="10" height="10" rx="2"/>
+    <rect x="1264" y="140" width="10" height="10" rx="2" opacity=".6"/>
+  </g>
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="92" y="111" fill="#7de8ed" font-size="16" font-weight="700" letter-spacing="5">MRLUTIN STUDIO  /  QUÉBEC</text>
+    <text x="88" y="231" fill="#f7f8ff" font-size="90" font-weight="800" letter-spacing="-5">MRLUTIN</text>
+    <rect x="94" y="266" width="70" height="4" rx="2" fill="url(#accent)"/>
+    <text x="94" y="316" fill="#c2c8e0" font-size="24" font-weight="500">Je construis des univers numériques.</text>
+    <text x="94" y="355" fill="#8791b3" font-size="16" letter-spacing="2">JEUX · OUTILS · EXPÉRIENCES WEB</text>
+  </g>
+  <g fill="#dbe3ff" opacity=".75">
+    <circle cx="911" cy="117" r="2"/><circle cx="950" cy="284" r="2"/>
+    <circle cx="1280" cy="214" r="2"/><circle cx="1045" cy="315" r="1.5"/>
+    <circle cx="1188" cy="88" r="1.5"/><circle cx="1295" cy="304" r="1.5"/>
+  </g>
+</svg>
